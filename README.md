@@ -10,15 +10,16 @@
    * **Key Contributions:**
      * Shipped [`--experimental-exclude` flag](https://github.com/google/osv-scanner/pull/2458) to **osv-scanner** — lets users skip directories via exact paths, glob patterns (`g:`), or regex (`r:`) during vulnerability scans.
 
-2. **[OmegaUp](https://github.com/omegaup/omegaup)**: Have 40+ merged PRs.
+2. **[Knative](https://github.com/knative)**: Have 70+ merged PRs.
+     * Contributed over 22K+ lines of code.
+     * Led the development and integration of the MCP feature for the func tool.
+  
+3. **[OmegaUp](https://github.com/omegaup/omegaup)**: Have 40+ merged PRs.
    * **Key Contributions:**
      * Engineered a [full-stack User Comparison module](https://github.com/omegaup/omegaup/pull/8678).
      * Modernized the [global notification system](https://github.com/omegaup/omegaup/pull/8670).
      * Shipped [User's Profile Statistics feature](https://github.com/omegaup/omegaup/pull/8712).
 
-3. **[Knative](https://github.com/knative)**: Have 70+ merged PRs.
-     * Contributed over 22K+ lines of code.
-     * Led the development and integration of the MCP feature for the func tool.
 
 **Internships**
 
