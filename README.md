@@ -11,7 +11,7 @@
      * Shipped [`--experimental-exclude` flag](https://github.com/google/osv-scanner/pull/2458) to **osv-scanner** — lets users skip directories via exact paths, glob patterns (`g:`), or regex (`r:`) during vulnerability scans.
 
 2. **[Knative](https://github.com/knative)**: Have 70+ merged PRs.
-     * Contributed over 22K+ lines of code.
+     * Contributed over 25K+ lines of code.
      * Led the development and integration of the MCP feature for the func tool.
   
 3. **[OmegaUp](https://github.com/omegaup/omegaup)**: Have 40+ merged PRs.
