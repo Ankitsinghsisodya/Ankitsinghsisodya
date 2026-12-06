@@ -4,27 +4,29 @@
 
 ### Works
 
+### Experience
+
+1. **[Google](https://workspaceupdates.googleblog.com/2026/09/create-and-edit-calculated-fields-in-Google-Sheets-pivot-tables-with-an-improved-editor.html?m=1)** — Software Engineering Intern, Google Sheets
+   * First intern in years on the team to ship a project to production.
+   * Completed 3 projects with **7k+ lines** of code changes across **27+ PRs**.
+
+2. **[BITAcademia](https://github.com/BitWebApp/BitWebApp-24)** — Tech Lead
+   * Lead the official academic platform for BIT Mesra, streamlining academic management for students, faculty, and administration.
+
+3. **[TLE Eliminator](https://www.tle-eliminators.com/)** — DSA Mentor Intern
+   * Resolved **700+ queries** in 9 months.
+   * Earned "Top Mentor" recognition for four consecutive weeks.
+
 **Open Source**
 
-1. **[Google](https://github.com/google/osv-scanner)**
-   * **Key Contributions:**
-     * Shipped [`--experimental-exclude` flag](https://github.com/google/osv-scanner/pull/2458) to **osv-scanner** — lets users skip directories via exact paths, glob patterns (`g:`), or regex (`r:`) during vulnerability scans.
-
-2. **[Knative](https://github.com/knative)**: Have 70+ merged PRs.
+1. **[Knative](https://github.com/knative)**: Have 70+ merged PRs.
      * Contributed over 25K+ lines of code.
      * Led the development and integration of the MCP feature for the func tool.
   
-3. **[OmegaUp](https://github.com/omegaup/omegaup)**: Have 40+ merged PRs.
-   * **Key Contributions:**
+2. **[OmegaUp](https://github.com/omegaup/omegaup)**: Have 40+ merged PRs.
      * Engineered a [full-stack User Comparison module](https://github.com/omegaup/omegaup/pull/8678).
      * Modernized the [global notification system](https://github.com/omegaup/omegaup/pull/8670).
      * Shipped [User's Profile Statistics feature](https://github.com/omegaup/omegaup/pull/8712).
-
-
-**Internships**
-
-1. **[BITAcademia](https://github.com/BitWebApp/BitWebApp-24)**: Official academic platform for BIT Mesra to streamline academic management for students, faculty, and administration.
-2. **[TLE Eliminator](https://www.tle-eliminators.com/)**: DSA mentor resolving 700+ queries in 9 months. Earned "Top Mentor" appreciation for four consecutive weeks.
 
 **Personal**
 
